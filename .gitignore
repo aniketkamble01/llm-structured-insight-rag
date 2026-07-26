@@ -1,0 +1,17 @@
+# Environment variables / secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# OS/editor junk
+.DS_Store
+.vscode/
+.idea/
+
+# Downloaded model weights cache (sentence-transformers)
+.cache/

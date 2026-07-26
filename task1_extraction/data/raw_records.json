@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "text": "My order #4521 was supposed to arrive 5 days ago and it's still showing 'processing'. I need this for my daughter's birthday tomorrow. Please help urgently!"
+  },
+  {
+    "id": 2,
+    "text": "The app crashes every time I try to open the settings page. This has been happening since the last update. Really frustrating."
+  },
+  {
+    "id": 3,
+    "text": "Just wanted to say thank you to your support team, Priya, for resolving my billing issue so quickly yesterday. Great service!"
+  },
+  {
+    "id": 4,
+    "text": "I was charged twice for my monthly subscription this month. Please refund the duplicate charge as soon as possible."
+  },
+  {
+    "id": 5,
+    "text": "Can someone explain how to change my account email address? I couldn't find the option in the profile menu."
+  },
+  {
+    "id": 6,
+    "text": "URGENT: My account has been locked and I cannot access any of my saved files for an important client presentation in 2 hours. Need immediate assistance."
+  },
+  {
+    "id": 7,
+    "text": "The product I received is completely different from what was shown on the website. I want a full refund and I am very disappointed."
+  },
+  {
+    "id": 8,
+    "text": "Loved the new dashboard redesign! Much cleaner and easier to navigate than before. Kudos to the design team."
+  },
+  {
+    "id": 9,
+    "text": "I have a minor question - does the premium plan include access to the API, or is that a separate add-on?"
+  },
+  {
+    "id": 10,
+    "text": "This is the third time this month my payment has failed even though my card is valid and has sufficient balance. Extremely annoyed at this point."
+  },
+  {
+    "id": 11,
+    "text": "The mobile app is a bit slow to load images sometimes, but overall it works fine. Just a small observation."
+  },
+  {
+    "id": 12,
+    "text": "My data export request from last week still hasn't been processed. It's not blocking my work but I'd like an update on the status."
+  },
+  {
+    "id": 13,
+    "text": "Absolutely furious - your service caused me to miss a critical deadline because the file upload feature was down for 6 hours straight with zero communication from your team!"
+  },
+  {
+    "id": 14,
+    "text": "Quick question: is there a dark mode option available anywhere in the settings? Couldn't find it but not a big deal."
+  },
+  {
+    "id": 15,
+    "text": "The customer support chat disconnected three times during my conversation and I had to repeat my issue each time. Please fix this - it wasted a lot of my time."
+  },
+  {
+    "id": 16,
+    "text": "Just upgraded to the annual plan and the process was smooth and quick. No complaints at all, nice experience."
+  }
+]

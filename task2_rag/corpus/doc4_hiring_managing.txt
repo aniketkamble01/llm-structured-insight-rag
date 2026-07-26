@@ -1,0 +1,48 @@
+Hiring and Managing Remote Teams
+
+Hiring for remote positions differs from traditional hiring in a few
+important ways. Because location is no longer a constraint, companies
+hiring remotely often receive far more applications per role than they
+would for an office-based position in a single city. This means remote
+hiring processes typically need clearer, more structured screening steps
+to manage volume fairly and consistently, rather than relying on informal
+judgment calls.
+
+Interviewing remotely also removes some signals that in-person interviews
+provide, such as a firm handshake or general office rapport, so many
+companies place more weight on structured work samples or paid trial
+tasks that closely resemble the actual work the candidate would do. This
+is intended to reduce bias and better predict on-the-job performance than
+conversation alone.
+
+Once hired, managing remote employees requires a shift from managing by
+observation to managing by outcomes. A manager who cannot see whether
+someone is at their desk must instead rely on clearly defined goals,
+regular but lightweight check-ins, and trust that the work will get done
+even if the manager cannot verify it by looking. Managers who struggle
+with this shift sometimes fall into a pattern of excessive monitoring,
+such as requiring constant status updates or tracking software, which
+tends to reduce trust and morale rather than improve output.
+
+One-on-one meetings become especially important in a remote setting, since
+they may be one of the few dedicated times a manager and employee talk
+directly. These meetings are commonly used not just for status updates but
+for career development conversations, feedback, and simply checking in on
+how the employee is doing personally, since a manager will not otherwise
+observe changes in mood or energy the way they might in a shared office.
+
+Performance reviews for remote employees also tend to rely more heavily on
+documented outcomes and peer feedback, since a remote manager has less
+direct visibility into day-to-day work. This makes clear goal-setting at
+the start of a review period especially important, so that both manager
+and employee have a shared, written understanding of what success looks
+like.
+
+Onboarding new remote hires deserves particular attention, since the first
+weeks at a new company are typically when the most informal learning
+happens through casual observation of colleagues. Companies that onboard
+remote employees well tend to assign a dedicated buddy or mentor separate
+from the direct manager, someone the new hire can ask small questions to
+without feeling like they are wasting their manager's time, which helps
+replace the informal learning that would otherwise happen in a physical
+office.

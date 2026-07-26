@@ -1,0 +1,50 @@
+Tools Commonly Used for Remote Work
+
+Remote teams rely heavily on software to replace the informal communication
+that used to happen in a physical office. These tools generally fall into a
+few categories: synchronous communication, asynchronous communication,
+project tracking, and file storage.
+
+Synchronous communication tools allow real-time conversation and are used
+for video meetings, quick calls, or screen sharing. These are best suited
+for discussions that benefit from back-and-forth dialogue, such as brain-
+storming, sensitive conversations, or onboarding walkthroughs. Overuse of
+synchronous meetings is a common complaint among remote workers, since back
+-to-back video calls across time zones can be exhausting and leave little
+time for focused individual work.
+
+Asynchronous communication tools, most commonly team chat applications and
+shared documents, allow people to contribute on their own schedule without
+requiring everyone to be online at the same time. This is especially
+important for distributed teams spanning multiple time zones, where it may
+be the middle of the night for one teammate while another is at their desk.
+Well-run remote teams tend to default to asynchronous communication for
+anything that does not urgently require a live conversation, reserving
+synchronous meetings for the cases that truly benefit from real-time
+interaction.
+
+Project tracking tools help teams see what tasks are in progress, who owns
+them, and what is blocked. Because remote managers cannot simply glance
+around an office to see what people are working on, these tools become the
+primary way work is made visible. Common features include task boards,
+due dates, and automatic status updates.
+
+File storage and document collaboration tools give everyone a single shared
+place to find the latest version of a file rather than emailing versions
+back and forth. Version history features are especially valued, since they
+let teams see who changed what and revert mistakes.
+
+Beyond software, many remote teams establish norms in writing, such as
+expected response times, which hours are considered core overlapping hours
+for meetings, and how urgent matters should be escalated. These written
+norms reduce the ambiguity that remote workers often report as one of
+their biggest early frustrations.
+
+Notification management is a smaller but frequently mentioned tool-related
+challenge. With multiple chat channels, email, and project boards all
+sending alerts throughout the day, remote employees can end up feeling
+that they must constantly monitor several applications at once just to
+avoid missing something important. Teams that document exactly which tool
+should be used for which purpose, for example reserving chat for quick
+questions and email for external communication, tend to reduce this kind
+of notification fatigue considerably.
